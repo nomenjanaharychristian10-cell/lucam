@@ -1,0 +1,13 @@
+# Éditeurs
+.vscode/
+.idea/
+
+# Système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Dépendances et fichiers temporaires
+node_modules/
+*.log
+*.tmp

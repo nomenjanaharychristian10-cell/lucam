@@ -1,0 +1,247 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Contacter Luca.">
+
+    <title>Contact — Luca</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/script.js" defer></script>
+
+</head>
+
+
+<body>
+
+    <div class="hex-background" aria-hidden="true" id="hexBackground"></div>
+
+
+    <!-- En-tête du site -->
+
+    <header class="site-header">
+
+        <a class="logo" href="../index.html">
+            LUCA<span>.</span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false">
+            ☰
+        </button>
+
+        <nav class="nav" id="mainNav">
+
+            <a href="../index.html">Accueil</a>
+            <a href="projets.html">Projets</a>
+            <a class="active" href="contact.html">Contact</a>
+
+        </nav>
+
+        <button class="theme-toggle" id="themeToggle" type="button">
+
+            <span id="themeIcon">☀</span>
+            <span id="themeLabel">Mode clair</span>
+
+        </button>
+
+    </header>
+
+
+
+    <!-- Contenu principal -->
+
+    <main class="page-main section-shell">
+
+
+        <!-- Présentation de la page -->
+
+        <section class="page-intro reveal">
+
+            <p class="eyebrow">RESTONS EN CONTACT · 03</p>
+
+            <h1>
+                Disons-nous <span class="gradient-text">bonjour.</span>
+            </h1>
+
+            <p>
+                Une question, une idée ou une collaboration ?
+                Envoie-moi un message.
+            </p>
+
+        </section>
+
+
+
+        <!-- Informations et formulaire de contact -->
+
+        <section class="contact-layout">
+
+
+            <!-- Informations de contact -->
+
+            <aside class="contact-aside glass-panel reveal">
+
+                <span class="panel-icon">✉</span>
+
+                <h2>Contact</h2>
+
+                <p>
+                    Tu peux compléter le formulaire. Pense à remplacer
+                    les coordonnées d'exemple par tes vraies informations
+                    avant la publication.
+                </p>
+
+
+                <div class="contact-detail">
+
+                    <small>E-MAIL</small>
+
+                    <span>luca.exemple@email.com</span>
+
+                </div>
+
+
+                <div class="contact-detail">
+
+                    <small>LOCALISATION</small>
+
+                    <span>Madagascar</span>
+
+                </div>
+
+
+                <div class="contact-detail">
+
+                    <small>DISPONIBILITÉ</small>
+
+                    <span>
+                        <i class="status-dot"></i>
+                        Ouvert aux échanges
+                    </span>
+
+                </div>
+
+            </aside>
+
+
+
+            <!-- Formulaire de contact -->
+
+            <form class="contact-form glass-panel reveal" id="contactForm">
+
+                <h2>Envoyer un message</h2>
+
+
+                <label for="name">Nom complet</label>
+
+                <input
+                    id="name"
+                    name="name"
+                    type="text"
+                    placeholder="Ton nom"
+                    required
+                    minlength="2"
+                >
+
+
+                <label for="email">Adresse e-mail</label>
+
+                <input
+                    id="email"
+                    name="email"
+                    type="email"
+                    placeholder="nom@exemple.com"
+                    required
+                >
+
+
+                <label for="subject">Sujet</label>
+
+                <select id="subject" name="subject" required>
+
+                    <option value="">Choisir un sujet</option>
+
+                    <optgroup label="Échange">
+
+                        <option>Question</option>
+                        <option>Collaboration</option>
+                        <option>Projet</option>
+
+                    </optgroup>
+
+                    <option>Autre</option>
+
+                </select>
+
+
+                <label for="message">Ton message</label>
+
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="5"
+                    maxlength="500"
+                    placeholder="Écris ton message ici..."
+                    required
+                ></textarea>
+
+
+                <label class="check-line">
+
+                    <input
+                        type="checkbox"
+                        name="consent"
+                        required
+                    >
+
+                    J'accepte que mes informations soient utilisées
+                    pour répondre à mon message.
+
+                </label>
+
+
+                <button class="button button-primary" type="submit">
+                    Préparer le message ↗
+                </button>
+
+
+                <p class="form-note" id="formNote" role="status">
+                    Ce formulaire de démonstration n'envoie pas encore
+                    de courrier électronique.
+                </p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- Pied de page -->
+
+    <footer class="site-footer">
+
+        <a class="logo" href="../index.html">
+            LUCA<span>.</span>
+        </a>
+
+        <p>
+            Merci pour ta visite !
+        </p>
+
+        <span>
+            © <span class="year"></span> Luca
+        </span>
+
+    </footer>
+
+
+</body>
+
+</html>

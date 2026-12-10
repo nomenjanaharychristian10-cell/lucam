@@ -1,0 +1,15 @@
+Police Glass Houses
+-------------------
+Le projet est déjà fonctionnel sans ce fichier.
+Si tu possèdes une version autorisée de la police Glass Houses (.ttf ou .woff2),
+place-la dans ce dossier sous le nom GlassHouses.ttf.
+
+Puis ajoute au début de css/style.css :
+@font-face {
+  font-family: "Glass Houses";
+  src: url("../fonts/GlassHouses.ttf") format("truetype");
+  font-display: swap;
+}
+
+Et remplace la règle .hero h1 par :
+.hero h1 { font-family: "Glass Houses", var(--font); }
